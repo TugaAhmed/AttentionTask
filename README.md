@@ -147,8 +147,6 @@ The task performance dataset includes:
   - `no` → incorrect
   - `none` → not filled
 
-- **Selection Times:**  
-  The timestamp at which each empty position was filled during the level.
 
 ## Research Use & Citation
 
